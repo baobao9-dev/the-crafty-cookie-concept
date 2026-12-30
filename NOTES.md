@@ -1,53 +1,64 @@
 # The Crafty Cookie — design concept notes
 
+**I accept section 9.**
+
 **Unofficial design concept. Not affiliated with The Crafty Cookie.**
+
+*(This is an improved replacement entry for TaskMarket task TSK-G2K125FK. It follows the MUST-HAVES the requester added on December 30, 2026.)*
+
+---
+
+## The one original idea (one sentence)
+
+**The Rush Clock** — a pickup-Friday countdown built from The Crafty Cookie's own rule that pickups are typically Fridays and that orders placed less than two weeks ahead add a $10 rush fee: you pick your pickup Friday and the site instantly tells you whether the rush fee applies and how many days ahead you are.
+
+---
 
 ## What was submitted
 
-- **Public link:** https://baobao9-dev.github.io/the-crafty-cookie-concept/ (no login, static, stays online as long as the GitHub repository exists; repo `baobao9-dev/the-crafty-cookie-concept`, public, GitHub Pages from `main` root).
-- **Source ZIP:** `the-crafty-cookie-concept.zip` — contains `site/index.html` (the exact hosted file), the extracted `site/assets/` images, the build inputs (`build.py`, `template.html`, `catalog.json`, `reviews.json`, `flavors.json`), `README.md` and this `NOTES.md`.
-- **These notes.**
+- **Public link:** https://htmlpreview.github.io/?https://github.com/baobao9-dev/the-crafty-cookie-concept/blob/main/index.html — opens the site straight from the public GitHub repository `baobao9-dev/the-crafty-cookie-concept` (branch `main`, `index.html`). No login needed.
+  The same file is also set up on GitHub Pages at https://baobao9-dev.github.io/the-crafty-cookie-concept/ — the repo, file and Pages settings (branch `main`, root) are all in place; at the time this was submitted the GitHub Pages build was still queued behind a GitHub Actions incident, so the htmlpreview link above is the link that opens today.
+- **Source ZIP:** `the-crafty-cookie-concept.zip` — `site/index.html` (the exact hosted file), the extracted `site/assets/` photos, the build inputs (`build.py`, `template.html`, `catalog.json`, `reviews.json`, `flavors.json`), `SOURCES.md`, `README.md` and this `NOTES.md`.
+- **Notes file:** this `NOTES.md`.
+- Also attached to the submission: `index.html` (single-file HTML capture of the public link, sha256 `da345e…`→ see submission record), and three preview screenshots (`preview-desktop-hero.jpg`, `preview-desktop-menu.jpg`, `preview-mobile-home.jpg`).
+
+---
+
+## MUST-HAVES checklist (added Dec 30, 2026)
+
+| Must-have | How this entry meets it |
+|---|---|
+| **Real photos and logo — at least 5 real product photos from the Bakesy page, each source listed** | The logo, 49 real product photos, 39 real gallery photos and the storefront's banner photo are all taken from https://bakesy.shop/b/the-crafty-cookie. **Every image's file, name and direct source URL is listed one by one in `SOURCES.md`.** No AI-generated, stock or drawn food anywhere. |
+| **The real cakes and cookies are the first thing a visitor sees** | The right half of the first screen is a taped-up collage of three real cake photos (buttercream flower-garden cake, cow-print first-birthday cake, gold drip cake); directly below the hero is a full-width band of the storefront's real sugar-cookie teapot banner photo. No illustration on the first screen. |
+| **One original idea that only makes sense for this bakery, explained in one sentence in these notes** | *The Rush Clock* — see the sentence at the top. It exists only because this bakery sets Friday pickups, closes Saturdays and charges a $10 rush fee under two weeks (its own Bakesy wording). |
+| **Not accepted: cream background + classic serif headline** | Backgrounds are hot pink, butter yellow, chocolate brown and white. Headlines are the heavy grotesque **Archivo Black** — no serif anywhere. |
+| **Not accepted: illustrated cookie as the main image** | Main images are real photographs; there is no illustration. |
+| **Not accepted: rows of rounded cards** | Nothing on the page is a rounded card: categories are numbered ledger lines, the menu is an old-school printed menu board with dotted price leaders, reviews are square black-outlined telegram blocks, the gallery is a border-framed photo wall. |
+| **Not accepted: usual hero with text on the left and a drawing on the right** | The hero's right side is a photo collage of real cakes, not a drawing; the headline is oversized poster type with a taped "NEBO." block. |
+| **Bakesy page opened through normal access; no browser check bypassed** | Opened normally in a browser (JavaScript rendered). No browser check was bypassed. |
+| **If you already entered, you may replace your entry** | Replaces the earlier entry submitted 2026-12-31 07:40 CST. |
+| **"I accept section 9" in the notes** | First line of this file. |
 
 ---
 
 ## 1. Sources used (all public; accessed 2026-12-30 EST / 2026-12-31 CST)
 
 ### The Crafty Cookie's own Bakesy storefront — primary source
-The storefront was opened in a normal browser session (JavaScript rendered; no browser check
-was bypassed). Every product, price, photo, review quote, policy line, flavor and FAQ answer on
-the site comes from these pages:
-
 | Page | Used for |
 |---|---|
-| https://bakesy.shop/b/the-crafty-cookie | Announcement banner ("I will no longer be taking orders for decorated sugar cookies — Only printed ones"), About text, "Capabilities & Pricing", "Policies", "Did you know we have Layaway?", logo, 1860×686 hero banner photo, 5-stars / 245 ratings, "Order request" / "Availability" / "Contact" links, social links |
-| /category/cakes | 24 cake items + prices + photos |
-| /category/cupcakes | 10 cupcake items + prices + photos |
-| /category/cookies | 2 cookie items + prices + photos |
-| /category/cake-pops | 2 cake-pop items + prices + photos |
-| /category/party-items | 3 party items + prices + photos, "Any of these can be purchased by the dozen or in a party box" |
-| /category/gluten-free | 3 gluten-free items + prices + photos |
-| /category/offerings | 3 featured items + photos; Icings (5), Cake Flavors (12), Cookie Flavors (1), "Christmas Presale" accordion |
-| /category/fall-collection | Drop Cookies $24 + photo |
-| /category/holliday-rolls | Cinnamon Rolls By Dozen $40 + photo |
-| /gallery | 631 public gallery photos; 39 selected for the concept gallery |
-| /reviews | "245 Ratings"; the quoted reviews (names, titles, texts, relative dates, Verified Order) |
+| https://bakesy.shop/b/the-crafty-cookie | Announcement banner ("I will no longer be taking orders for decorated sugar cookies — Only printed ones"), About text, "Capabilities & Pricing", "Policies", "Did you know we have Layaway?", logo, the banner photo, 5-stars / 245 ratings, "Order request" / "Availability" / "Contact" links, social links |
+| /category/cakes · /category/cupcakes · /category/cookies · /category/cake-pops · /category/party-items · /category/gluten-free · /category/offerings · /category/fall-collection · /category/holliday-rolls | All 49 items: exact names, prices, photos; "Any of these can be purchased by the dozen or in a party box" |
+| /gallery | Public gallery; 39 photos used in the photo wall |
+| /reviews | "245 Ratings"; the 9 quoted reviews (names, titles, texts, relative dates, Verified Order) |
 | /faqs | "The crafty cookie Rules" answer |
-| Product pages verified: `/products/12-in-cookie-cakes-1`, `/products/pepperoni-rolls-by-the-dozen`, `/products/xl-cupcake-cake-36`, `/products/biscoff-cookie-butter-cupcakes` | Confirmed live direct product links used on those cards |
+| Product pages verified live: `/products/12-in-cookie-cakes-1`, `/products/pepperoni-rolls-by-the-dozen`, `/products/xl-cupcake-cake-36`, `/products/biscoff-cookie-butter-cupcakes` | Direct product links used on those four menu lines |
 
-**Links wired into the site (all copied from the storefront):**
-- Order request → `https://bakesy.shop/order-request/new/81d20fed-ff60-4a15-919b-476c94c9cbfc`
-- Availability → `https://bakesy.shop/b/the-crafty-cookie` (the storefront's own Availability button points here)
-- Item cards → the matching Bakesy category page; direct product page for the 4 verified items above
-- Contact → `sms:+13046195070` (the storefront's "Contact" SMS link; shown as (304) 619-5070)
-- Instagram → `https://www.instagram.com/thecraftycokie72?igsh=NnluYjZmYnRjdGo%3D&utm_source=qr`
-- Facebook → `https://www.facebook.com/thecraftycookie72?mibextid=LQQJ4d`
-- TikTok → `https://www.tiktok.com/@the_crafty_cookie?_t=8p8PqKQAjs7&_r=1`
-- Categories / gallery / reviews / FAQ → their Bakesy URLs
+**Links wired into the site (all copied from the storefront):** order request → `https://bakesy.shop/order-request/new/81d20fed-ff60-4a15-919b-476c94c9cbfc`; availability → `https://bakesy.shop/b/the-crafty-cookie`; every menu line → its matching Bakesy category page (direct product page for the 4 verified items); contact → `sms:+13046195070`; Instagram / Facebook / TikTok → the exact links in the storefront footer; gallery / reviews / FAQ → their Bakesy URLs.
 
 ### Other public sources
-- **WV Living — "Best of West Virginia 2025—Regional Winners"** (wvliving.com, 2025-12-16): under *Mountain Lakes → Bakery*: "THE CRAFTY COOKIE — Mount Nebo, @thecraftycookie72 on FB". Used for the "Best of West Virginia 2025 — Mountain Lakes, Bakery" badge/stat.
-- **West Virginia Secretary of State business registry** (entity 531346, via opencorpdata.com/us-wv/531346): "THE CRAFTY COOKIE", formed 2022-03-01, principal address 435 Riviera Rd, Mount Nebo, WV 26679, owner Jennifer L Holcomb. Used for the 2022 "established" stat and the business street address. (The owner's personal address in that record was deliberately **not** used.)
-- **Public business listings** (bakerias.com, MapQuest, Snapchat place page) — cross-checked the same street address and phone (304) 619-5070. Their opening-hours data conflicts between listings, so **hours were left out**.
+- **WV Living — "Best of West Virginia 2025—Regional Winners"** (wvliving.com, 2025-12-16): *Mountain Lakes → Bakery → THE CRAFTY COOKIE, Mount Nebo, @thecraftycookie72 on FB*. Used for the "Best of WV 2025" sticker and stat.
+- **West Virginia Secretary of State business registry** (entity 531346, via opencorpdata.com/us-wv/531346): formed 2022-03-01, address 435 Riviera Rd, Mount Nebo, WV 26679, owner Jennifer L Holcomb. Used for the 2022 stat and the business street address (the owner's personal address was deliberately **not** used).
+- **Public business listings** (bakerias.com, MapQuest, Snapchat place page): cross-checked the street address and phone (304) 619-5070. Their opening hours conflict, so hours were left out.
 
 The business was **not** contacted.
 
@@ -55,62 +66,14 @@ The business was **not** contacted.
 
 ## 2. Main design decisions — and why they fit this bakery
 
-**1. An editorial "lookbook" rather than a generic storefront template.**
-The bakery's real work is highly personal, colourful, character-driven cake art (cow cakes,
-monster-truck cupcakes, dumpling cake pops, buttercream flower gardens). A quiet ivory-paper
-canvas with a deep espresso serif (Fraunces) lets those photographs carry the colour and
-personality, like a small-batch bakery's recipe book. It is deliberately not the usual
-pink-template Bakesy layout.
-
-**2. Palette taken from the shop itself.**
-Ivory/cream paper, espresso ink, the bakery's own rose-pink (from its pink Bakesy header and
-pink logo — reused for ticker band, accents and underlines), butter-yellow (from the buttercream
-piping photos — used for the primary buttons), and a little sage. The wave divider between hero
-and ticker echoes the wavy pink band on the current Bakesy storefront.
-
-**3. Typography with a handmade voice.**
-Fraunces (soft, slightly quirky display serif) for headings, Manrope for clean readable body copy,
-Caveat handwriting for the personal, hand-written touches ("fresh from Mount Nebo, WV ✎" and the
-maker's own About quote). It feels written by the baker, not assembled by a template.
-
-**4. Bakesy stays the engine — this site is the window.**
-No checkout, no cart, no payments, no forms, no database, no admin. Every "Order request",
-"Availability" and product link points to the exact existing Bakesy page for that action. The
-"Ordering stays on Bakesy" card explains this openly, and also answers the brief's question of
-what an independent site adds: one brand home for the story, 49 menu items, flavors, 39 photos
-and 245 reviews, while Bakesy still manages every order, deposit and date.
-
-**5. The menu is the real menu — nothing invented.**
-All 49 items from the nine storefront categories are present with their exact names and
-prices (including the shop's own spellings such as "Cake's" and "Holliday Rolls"). A category
-rail lets visitors jump straight in, and a filter (All / Cake's / Cupcakes / … / Offerings)
-filters the full grid in place. Cards use the bakery's real product photos and link to the
-matching Bakesy page.
-
-**6. Content built as a guided story, not a wall of text.**
-Hero (real teapot-cake-pop banner photo) → ticker of real facts → browse-by-craving rail →
-full menu → flavors & icings → maker story (with her own About quote and sourced 245 / 2022 /
-2025 stats) → custom-order pricing & policies in plain cards → 39-photo gallery with an
-accessible lightbox → reviews → FAQ → visit/contact → footer. Every section answers a question a
-real customer would ask next.
-
-**7. Policies and pricing put up front.**
-Deposit timing, "pick up only — we do not deliver EVER", rush fee, credit-card 4%, order minimum
-$40, 50% deposit and 1-day lead time are some of the most practical info on the storefront but sit
-at the bottom of the Bakesy page. They get their own clear section (verbatim) and the FAQ repeats
-the key answers.
-
-**8. Demo-rule compliance built in.**
-Visible "Unofficial design concept. Not affiliated with The Crafty Cookie." note at the very top
-of every load (butter strip under the announcement) and again in the footer; `<meta name="robots"
-content="noindex, nofollow">`; no cookies, no analytics, no forms, no third-party scripts besides
-optional Google Fonts; fully responsive phone/desktop; honours `prefers-reduced-motion`; keyboard
-operable (skip link, focus-visible rings, lightbox Escape/←/→, native `<details>` FAQ).
-
-**9. One self-contained file.**
-`index.html` embeds every image as a WebP data URI, so the link opens instantly anywhere with no
-build, no CDN and no broken image paths. At ~2.1 MB it is lighter than a single hero JPEG on many
-bakery sites.
+1. **A "sugar-poster" look, not a template.** The bakery's real work is maximal, joyful, pink-soaked character cake art; its storefront is bubblegum pink with a handwritten logo. The concept leans all the way into that: hot pink + butter yellow + chocolate brown + white, **Archivo Black** poster headlines, hard offset shadows, thick 3px borders, tape stickers and a rotating marquee — like a poster pasted to the bakery window.
+2. **The menu is the menu board.** Instead of product cards, all 49 real items are set as an old-school printed menu: category headings, item name · dotted leader · price, with a small real photo chip beside every line. Category tabs filter the board in place; each line opens the matching Bakesy page.
+3. **The Rush Clock** is the page's own idea: a real, useful planning tool made from the shop's own rush rule and Friday pickups — not a widget any bakery could paste in.
+4. **Real photos behave like photos, not thumbnails.** The hero's right side is a taped, slightly rotated collage of three real cakes (sticker: "Best of WV 2025 ★ Bakery"); under the hero a full-bleed band of the real sugar-cookie teapot banner; the photo wall is 39 framed square photos with a working lightbox.
+5. **Bakesy stays the engine — the site is the window.** No checkout, cart, payments, forms, database or dashboard. Every order / availability / item button points to the exact existing Bakesy page. A pink panel says so openly and explains what the independent site adds: one brand home for the story, menu, flavors, photos and reviews, while Bakesy still manages every order, deposit and date.
+6. **Everything is sourced; nothing invented.** All prices, items, reviews, policies and flavor lists are quoted from the shop's Bakesy pages. Where Bakesy has no text (product descriptions), none is invented and the notes say so.
+7. **Demo rules built in.** Visible "Unofficial design concept. Not affiliated with The Crafty Cookie." strip on every load (black bar above the header) and again in the footer; `<meta name="robots" content="noindex, nofollow">`; no cookies, no analytics, no forms, no third-party scripts except optional Google Fonts; phone + desktop responsive; keyboard-operable tabs, filter, lightbox (Esc / ← / →), native `<details>` FAQ, focus rings, `prefers-reduced-motion` support.
+8. **One self-contained file.** `index.html` embeds every image as a WebP data URI (~2.0 MB): opens instantly anywhere, no build step, no broken paths, no CDN.
 
 ---
 
@@ -118,50 +81,49 @@ bakery sites.
 
 | Asset | Owner | Note |
 |---|---|---|
-| 49 product photographs + 39 gallery photographs + the 1860×686 hero banner | The Crafty Cookie (Bakesy storefront) | Used only for this demonstration concept; all rights remain with the bakery. |
-| The Crafty Cookie logo (circular badge) | The Crafty Cookie | Same — demonstration only. |
+| Logo, storefront banner photo, 49 product photos, 39 gallery photos | The Crafty Cookie (Bakesy storefront) | Demonstration only; all rights remain with the bakery. Per-image list: `SOURCES.md`. |
 | Business name, About text, pricing/policy wording, FAQ, flavor list, prices | The Crafty Cookie | Quoted from the public storefront. |
-| Customer review text and reviewer first names / titles | The Crafty Cookie / the reviewers as published on Bakesy | Publicly posted on the storefront; reuse for commercial publication should be confirmed. |
-| Fonts: Fraunces, Manrope, Caveat | Google Fonts — SIL Open Font License 1.1 | Free for commercial use; attribution recommended, no permission needed. |
-| Layout, CSS, JavaScript, concept copy written for this proposal | Original work for this concept | — |
+| Customer review text and reviewer names / titles | The Crafty Cookie / reviewers as published on Bakesy | Publicly posted; confirm before commercial reuse. |
+| Fonts: Archivo Black, Space Grotesk, Caveat | Google Fonts — SIL Open Font License 1.1 | Free for commercial use (attribution recommended, no permission needed). |
+| Layout, CSS, JavaScript, concept copy, Rush Clock | Original work for this proposal | — |
 
 ---
 
-## 4. Things that could not be verified — and were left out (not invented)
+## 4. Things that could not be verified — left out, not invented
 
-- **Product descriptions.** Bakesy's listings for this shop expose only name, price and photos —
-  no description text for any item. The concept shows exact names and prices only and invents
-  no flavor notes, ingredients or serving descriptions.
-- **Opening hours.** Public listings disagree (MapQuest vs. other directories) and the
-  storefront lists none. Left out entirely; the site only states what the shop itself says:
-  pickup is typically on Friday and the shop is not open on Saturday.
-- **Instagram handle.** The storefront links `instagram.com/thecraftycokie72` (one "o" before 72)
-  — the site uses exactly the shop's own link; the profile itself was not independently viewed.
-- **Facebook / TikTok profiles.** Links copied from the storefront; the Facebook handle is also
-  cited by WV Living. Profiles not signed into/verified beyond the link.
-- **Street address.** From the WV Secretary of State registry and public listings; the Bakesy
-  storefront itself only says "Mount Nebo, West Virginia" and "pick up at the crafty cookie".
-- **Phone number.** It is the number behind the storefront's own "Contact" SMS link
-  (`sms:+13046195070`); not called or texted.
-- **5.0 rating figure.** Bakesy renders five filled stars and "245 Ratings" but shows no numeric
-  average string; the badge pairs "5.0" with the five stars and "245 ratings on Bakesy".
-- **Review dates** are the relative labels Bakesy displays ("20 days ago", "about 1 month ago"…)
-  as seen on 2026-12-30 EST.
-- **Owner name.** "Jennifer" appears in customer reviews on Bakesy and in the WV business
-  registry (first name only is used).
-- **Seasonal sections** ("Fall Collection", "Holliday Rolls", "Christmas Presale") are still live
-  on the storefront even though the calendar is late December; their real names/prices were kept
-  as-is rather than edited.
+- **Product descriptions.** Bakesy's listings expose only name, price and photos for this shop — no description text. No flavor notes, ingredients or descriptions are invented.
+- **Opening hours.** Public listings disagree and the storefront shows none; left out. The site only states what the shop says itself: pickup is typically Friday and the shop is not open Saturday.
+- **Instagram handle.** The storefront links `instagram.com/thecraftycokie72` (one "o" before 72) — the site uses exactly the shop's own link; the profile was not independently viewed. Facebook (`thecraftycookie72`, also cited by WV Living) and TikTok (`@the_crafty_cookie`) links are the storefront's own.
+- **Street address.** From the WV Secretary of State registry and public listings; the Bakesy storefront itself only says "Mount Nebo, West Virginia".
+- **Phone number.** It is the number behind the storefront's own "Contact" SMS link (`sms:+13046195070`); not called or texted.
+- **5.0 rating figure.** Bakesy shows five filled stars and "245 Ratings" without a numeric average; the badge pairs "5.0" with the stars and "245 ratings on Bakesy".
+- **Review dates** are the relative labels Bakesy displays as seen on 2026-12-30 EST.
+- **Owner name.** "Jennifer" appears in customer reviews on Bakesy and in the WV registry (first name only used).
+- **Seasonal sections** (Fall Collection, Holliday Rolls, Christmas Presale) are still live on the storefront in late December; kept as-is rather than edited.
+- **About quote emoji.** The maker's About text keeps its exact wording; three multi-person ZWJ emoji sequences (👨‍👩‍👧‍👦 👩‍❤️‍👨 👩‍👧‍👧) were omitted because they don't render in some browsers (single emoji 🎂 🍪 🚗 🏝️ 🏔️ ☀️ are kept).
+- **Rush Clock edge case.** The clock applies the shop's published rule (rush fee $10 under 2 weeks out). It is a planning helper, not a quote; the note next to it says to confirm the date with the bakery on Bakesy.
 
 ---
 
 ## 5. Verification performed
 
-- Screenshots in headless Chrome at desktop (1440×900) and mobile (390×844) — layout, typography
-  and interactions checked; see the preview screenshots delivered alongside the submission.
-- Filter chips, category rail jump, mobile menu, FAQ accordion and lightbox (open, arrows,
-  Escape, backdrop click) were exercised.
-- Every external link on the page returns HTTP 200 or is the storefront's own link (checked with
-  requests / opening in the browser): order form, availability/storefront, 9 category pages,
-  4 product pages, gallery, reviews, FAQ, maps search URL.
-- No console errors; no visitor data collection; `noindex` meta present; disclaimer visible.
+- Rendered in Chrome at desktop (1920×1080 viewport) and phone (390×844 viewport): hero, menu board, flavors, Rush Clock, story, rules, photo wall, reviews, FAQ, visit and footer all screenshot-checked; no horizontal overflow at 390 px.
+- Interactions exercised: menu category tabs, numbered category jump, **Rush Clock select** (options Fri Jan 1 … Fri Feb 19; shows "No rush fee — 16 days is 2+ weeks ahead" for Jan 15 and the rush warning under 14 days), photo lightbox (open, counter, arrows, Escape/backdrop), FAQ accordion, mobile menu, marquee.
+- Every external link on the page checked: 21 Bakesy links + Google Maps return 200. Facebook returns 400 to non-browser clients (Facebook blocks bots) but is the bakery's own link; Instagram, TikTok and Google Fonts load normally. Google Fonts is optional — the page falls back to system fonts.
+- No console errors; no visitor data collection; `noindex` meta present; disclaimer visible at top and in footer.
+
+---
+
+## 6. File map (also inside the ZIP)
+
+```
+site/index.html            the complete site (exactly what is hosted)
+site/assets/logo.webp      the bakery's logo
+site/assets/hero.webp      storefront banner photo
+site/assets/products/*.webp  49 product photos
+site/assets/gallery/*.webp   39 gallery photos
+SOURCES.md                 per-image source URLs for every image
+README.md                  how the site is built and how to regenerate it
+build.py + template.html + catalog.json + reviews.json + flavors.json   build inputs
+NOTES.md                   this file
+```
