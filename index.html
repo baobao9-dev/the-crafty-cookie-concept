@@ -1306,12 +1306,15 @@ footer{background:#150904;color:#d6c2b8;padding:2.6rem 0 1.8rem;font-size:.84rem
   var fridays = [];
   var f = nextFriday(today);
   for(var i=0;i<8;i++){ fridays.push(new Date(f)); f.setDate(f.getDate()+7); }
+  var defIdx = 0;
   fridays.forEach(function(dt, i){
     var o = document.createElement('option');
     var days = Math.round((dt - new Date(today.getFullYear(), today.getMonth(), today.getDate()))/86400000);
     o.value = i; o.textContent = fmt(dt) + ' — ' + days + ' days from today';
+    if(days >= 14 && defIdx === 0) defIdx = i;
     sel.appendChild(o);
   });
+  sel.value = defIdx;
   function update(){
     var dt = fridays[+sel.value || 0];
     var days = Math.round((dt - new Date(today.getFullYear(), today.getMonth(), today.getDate()))/86400000);
@@ -1324,7 +1327,7 @@ footer{background:#150904;color:#d6c2b8;padding:2.6rem 0 1.8rem;font-size:.84rem
       dVerdict.textContent = 'Rush fee +$10 per dozen — under 2 weeks out.';
     } else {
       dVerdict.className = 'verdict rush';
-      dVerdict.textContent = 'Rush fee +$10 per dozen — under 1 week out, so ask first.';
+      dVerdict.textContent = 'Rush fee +$10 per dozen — less than 1 week out.';
     }
   }
   if(sel){ sel.addEventListener('change', update); update(); }
