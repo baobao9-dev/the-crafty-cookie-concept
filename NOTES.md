@@ -16,8 +16,7 @@
 
 ## What was submitted
 
-- **Public link:** https://htmlpreview.github.io/?https://github.com/baobao9-dev/the-crafty-cookie-concept/blob/main/index.html — opens the site straight from the public GitHub repository `baobao9-dev/the-crafty-cookie-concept` (branch `main`, `index.html`). No login needed.
-  The same file is also set up on GitHub Pages at https://baobao9-dev.github.io/the-crafty-cookie-concept/ — the repo, file and Pages settings (branch `main`, root) are all in place; at the time this was submitted the GitHub Pages build was still queued behind a GitHub Actions incident, so the htmlpreview link above is the link that opens today.
+- **Public link:** https://baobao9-dev.github.io/the-crafty-cookie-concept/ — opens without a login; served by GitHub Pages from the public repository `baobao9-dev/the-crafty-cookie-concept` (branch `main`, root, `index.html`). Verified live at submission time: HTTP 200, byte-identical to the `site/index.html` in this ZIP. (Backup mirror, if ever needed: https://htmlpreview.github.io/?https://github.com/baobao9-dev/the-crafty-cookie-concept/blob/main/index.html .)
 - **Source ZIP:** `the-crafty-cookie-concept.zip` — `site/index.html` (the exact hosted file), the extracted `site/assets/` photos, the build inputs (`build.py`, `template.html`, `catalog.json`, `reviews.json`, `flavors.json`), `SOURCES.md`, `README.md` and this `NOTES.md`.
 - **Notes file:** this `NOTES.md`.
 - Also attached to the submission: `index.html` (single-file HTML capture of the public link, sha256 `da345e…`→ see submission record), and three preview screenshots (`preview-desktop-hero.jpg`, `preview-desktop-menu.jpg`, `preview-mobile-home.jpg`).
